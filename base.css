@@ -1,7 +1,21 @@
+html {
+    background-color: #37d47bb3;
+}
+button {
+    font-size: clamp(1rem, 1vw,2rem);
+    background-color: darkgreen;
+    box-shadow: 0px;
+    cursor: pointer;
+}
+button span{
+    background-color: darkgreen;
+}
+#mainr{
+    text-align: center;
+    font-size: clamp(1.3rem, 5vw,5rem);
+    margin-bottom: 10px;
+}
 #mdiv{
     background-color: greenyellow;
     opacity: 0.6;
-}
-#buttondiv{
-    background-color: darkcyan;
 }
