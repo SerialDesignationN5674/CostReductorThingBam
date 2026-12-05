@@ -12,6 +12,10 @@ class Numb {
         const s = `${this.mantissa}e${exp}`
         return s;
     }
+    exportinfo() {
+        const s = `${this.mantissa}e${this.exponent}`
+        return s
+    }
     clone() {
         var clonea = new Numb(this.mantissa, this.exponent);
         return clonea;
@@ -122,3 +126,4 @@ class Numb {
         return this
     }
 }
+export default class { Numb }
